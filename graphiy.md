@@ -84,6 +84,30 @@ Use only the approved Copilot model. Do not call external APIs, upload repositor
 
 
 
+
+
+
+
+Now enrich the existing Graphify knowledge graph and interactive HTML dashboard using all the semantic findings from your analysis.
+
+- Add meaningful descriptions and business context to nodes.
+- Replace generic community names with meaningful architectural and business domain names.
+- Enrich relationships with semantic explanations.
+- Include business logic, execution flows, data lineage, risks and handover questions.
+- Support progressive disclosure to reduce visual complexity.
+- Preserve all existing graph relationships and interactive functionality.
+
+Save the enriched outputs as:
+
+- `graphify-out/graph-enriched.json`
+- `graphify-out/graph-enriched.html`
+
+Preserve the original Graphify files. Make the enriched HTML self-contained and fully interactive.
+
+Do not install additional packages, call external APIs or modify application code.
+
+
+
 رحله ۶ — دستورات کاربردی دیگر
 دستور در Terminal	کاربرد
 graphify god-nodes --top 10	شناسایی ۱۰ مؤلفه مرکزی
